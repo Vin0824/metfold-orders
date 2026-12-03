@@ -226,14 +226,14 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
     <header class="topbar">
       <div class="brand">
         <h1>Metfold Orders</h1>
-        <p class="as-of">As of 3 Dec 2026 6:41 PM Melbourne <span class="upd-ago" id="upd-ago" data-ms="1796283660000"></span></p>
+        <p class="as-of">As of 4 Dec 2026 6:10 AM Melbourne <span class="upd-ago" id="upd-ago" data-ms="1796325000000"></span></p>
       </div>
       <button type="button" class="save-btn" id="save-jpg">Save as JPG</button>
     </header>
     <div class="tabs" role="tablist" aria-label="Branch">
       <button type="button" class="tab active" role="tab" aria-selected="true" data-branch="SUNBURY">Sunbury<span class="tab-count">6</span></button>
-<button type="button" class="tab" role="tab" aria-selected="false" data-branch="MELTON">Melton<span class="tab-count">2</span></button>
-<button type="button" class="tab" role="tab" aria-selected="false" data-branch="PAKENHAM">Pakenham<span class="tab-count">2</span></button>
+<button type="button" class="tab" role="tab" aria-selected="false" data-branch="MELTON">Melton<span class="tab-count">0</span></button>
+<button type="button" class="tab" role="tab" aria-selected="false" data-branch="PAKENHAM">Pakenham<span class="tab-count">3</span></button>
     </div>
     
     <div class="branch-panel" data-branch="SUNBURY" role="tabpanel">
@@ -246,8 +246,8 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
           <div class="metric-value">0</div>
           <div class="metric-label">Sent to production</div>
         </div>
-        <div class="metric">
-          <div class="metric-value">0</div>
+        <div class="metric metric-danger">
+          <div class="metric-value">1</div>
           <div class="metric-label">Pending for today</div>
         </div>
         <div class="metric">
@@ -269,12 +269,12 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Supervised Building Services Job 24549 - 31 Castello Dr Deanside</td><td>Shale Grey flashings + 3 rainheads + pops</td><td><span class="pri pri-date">09/12 AM DELIVERY</span></td><td class="time" title="3/12/2026 12:23 PM">6h 18m ago</td></tr>
-<tr><td>TPM (Dave tpm) - 125-127 Walton St Werribee (via B S)</td><td>Corrie Zinc/N/S, Klip-Lock .42 Zinc, 500 klips (small truck)</td><td><span class="pri pri-date">09/12 6AM SITE DELIVERY</span></td><td class="time" title="3/12/2026 4:59 PM">1h 42m ago</td></tr>
-<tr><td>Promac Plumbing (Murray Macdougall) PO 1719</td><td>4 flashings (Shale Grey?) - add to Colac delivery</td><td><span class="pri pri-date">ADD TO COLAC DELIVERY</span></td><td class="time" title="3/12/2026 5:29 PM">1h 12m ago</td></tr>
-<tr><td>MVCC Depot (Mick, mst5@bigpond) - 188 Holmes Rd Aberfeldie</td><td>Ocean Blue Corri 6x4270 + 4x1500; Opaque White fibreglass 2x4270 + 2x1500 if available</td><td><span class="pri pri-date">NO DATE GIVEN</span></td><td class="time" title="3/12/2026 5:55 PM">46m ago</td></tr>
-<tr><td>TPM (Dave) - add to Monday job (via B S)</td><td>Brackets 45x5, 270 wide Spandek x6</td><td><span class="pri pri-date">NO DATE GIVEN (add to Monday job)</span></td><td class="time" title="3/12/2026 5:00 PM">1h 41m ago</td></tr>
-<tr><td>Lysaght Geelong (Josh Sardi)</td><td>Quote: 1mm flashing / 4500 trough in colour</td><td><span class="pri pri-date">QUOTE</span></td><td class="time" title="3/12/2026 11:58 AM">6h 43m ago</td></tr>
+                <tr><td>SPDR Group (RT-Niharika) PO 130005 Job 24482 - 19 Ardrossan Cct Truganina</td><td>Monument, 14 dps and clip</td><td><span class="pri pri-today">04/12 PICK UP (TODAY)</span></td><td class="time" title="4/12/2026 6:05 AM">5m ago</td></tr>
+<tr><td>Promac Plumbing (Murray Macdougall) PO 1719</td><td>4 flashings (Shale Grey?) - add to Colac delivery</td><td><span class="pri pri-date">ADD TO COLAC DELIVERY</span></td><td class="time" title="3/12/2026 5:29 PM">12h 41m ago</td></tr>
+<tr><td>MVCC Depot (Mick, mst5@bigpond) - 188 Holmes Rd Aberfeldie</td><td>Ocean Blue Corri 6x4270 + 4x1500; Opaque White fibreglass 2x4270 + 2x1500 if available</td><td><span class="pri pri-date">NO DATE GIVEN</span></td><td class="time" title="3/12/2026 5:55 PM">12h 15m ago</td></tr>
+<tr><td>TPM (Dave) - add to Monday job (via B S)</td><td>Brackets 45x5, 270 wide Spandek x6</td><td><span class="pri pri-date">NO DATE GIVEN (add to Monday job)</span></td><td class="time" title="3/12/2026 5:00 PM">13h 10m ago</td></tr>
+<tr><td>SEEK (job ad expiring notice)</td><td>Not an order</td><td><span class="pri pri-date">NOT AN ORDER</span></td><td class="time" title="4/12/2026 6:05 AM">5m ago</td></tr>
+<tr><td>Lysaght Geelong (Josh Sardi)</td><td>Quote: 1mm flashing / 4500 trough in colour</td><td><span class="pri pri-date">QUOTE</span></td><td class="time" title="3/12/2026 11:58 AM">18h 12m ago</td></tr>
               </tbody>
             </table>
           </div>
@@ -323,7 +323,7 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
     <div class="branch-panel hidden" data-branch="MELTON" role="tabpanel">
       <section class="metrics" aria-label="Melton totals">
         <div class="metric">
-          <div class="metric-value">2</div>
+          <div class="metric-value">0</div>
           <div class="metric-label">Pending + sent today</div>
         </div>
         <div class="metric">
@@ -334,8 +334,8 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
           <div class="metric-value">0</div>
           <div class="metric-label">Pending for today</div>
         </div>
-        <div class="metric metric-warning">
-          <div class="metric-value">1</div>
+        <div class="metric">
+          <div class="metric-value">0</div>
           <div class="metric-label">Pending for tomorrow</div>
         </div>
       </section>
@@ -353,8 +353,7 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
                 </tr>
               </thead>
               <tbody>
-                <tr><td>HJS (Paul Serong) - 40 Katia Greenvale</td><td>F1 Dover White flashing 1 @ 1.2m (P-SO007910)</td><td><span class="pri pri-tomorrow">04/12 OR MON AM DELIVERY</span></td><td class="time" title="3/12/2026 6:12 PM">29m ago</td></tr>
-<tr><td>All About Metal Roofing (Kane) - batten order 31 Conductor Seymour</td><td>Battens 6m + batten zips, 4 drops</td><td><span class="pri pri-date">09/12 DELIVERY</span></td><td class="time" title="3/12/2026 5:25 PM">1h 16m ago</td></tr>
+                <tr class="empty"><td colspan="4">No pending open orders for this branch.</td></tr>
               </tbody>
             </table>
           </div>
@@ -385,7 +384,7 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
     <div class="branch-panel hidden" data-branch="PAKENHAM" role="tabpanel">
       <section class="metrics" aria-label="Pakenham totals">
         <div class="metric">
-          <div class="metric-value">2</div>
+          <div class="metric-value">3</div>
           <div class="metric-label">Pending + sent today</div>
         </div>
         <div class="metric">
@@ -415,8 +414,9 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
                 </tr>
               </thead>
               <tbody>
-                <tr><td>LST Roofing (Luke Tuddenham) - 13 Spearwood Rd Cardigan Ballarat</td><td>Surfmist flashings/cappings + interlocking panels</td><td><span class="pri pri-date">11/12 7:30AM DELIVERY</span></td><td class="time" title="2/12/2026 11:23 AM">1d 7h ago</td></tr>
-<tr><td>Amir Osmani (EKOPOD)</td><td>Quote: Nailstrip 25mm seam 265 cover, Matt Nightsky/Monument, wall+roof sheets, cappings &amp; flashings</td><td><span class="pri pri-date">QUOTE</span></td><td class="time" title="30/11/2026 5:48 PM">3d ago</td></tr>
+                <tr><td>LST Roofing (Luke Tuddenham) - 13 Spearwood Rd Cardigan Ballarat</td><td>Surfmist flashings/cappings + interlocking panels</td><td><span class="pri pri-date">11/12 7:30AM DELIVERY</span></td><td class="time" title="2/12/2026 11:23 AM">1d 18h ago</td></tr>
+<tr><td>SPDR Group (RT-Niharika) PO 130004</td><td>Not yet read</td><td><span class="pri pri-date">NOT YET READ</span></td><td class="time" title="4/12/2026 5:42 AM">28m ago</td></tr>
+<tr><td>Amir Osmani (EKOPOD)</td><td>Quote: Nailstrip 25mm seam 265 cover, Matt Nightsky/Monument, wall+roof sheets, cappings &amp; flashings</td><td><span class="pri pri-date">QUOTE</span></td><td class="time" title="30/11/2026 5:48 PM">3d 12h ago</td></tr>
               </tbody>
             </table>
           </div>
@@ -446,8 +446,8 @@ tr.empty td { color: var(--muted); font-style: italic; text-align: left; }
     <p class="note">Pending lists every open customer order, not only today's. Received is how long ago the first customer message arrived (to this sheet's As of time, Melbourne). Sent to production is today's sends only: SO number and customer, delivery date and priority from the latest Sales Order PDF.</p>
   </div>
   <script>
-    const AS_OF = "3 Dec 2026 6:41 PM Melbourne";
-    const DATA = {"SUNBURY": {"pending": [{"customer": "Supervised Building Services Job 24549 - 31 Castello Dr Deanside", "order": "Shale Grey flashings + 3 rainheads + pops", "priority": "09/12 AM DELIVERY", "received": "6h 18m ago", "received_title": "3/12/2026 12:23 PM"}, {"customer": "TPM (Dave tpm) - 125-127 Walton St Werribee (via B S)", "order": "Corrie Zinc/N/S, Klip-Lock .42 Zinc, 500 klips (small truck)", "priority": "09/12 6AM SITE DELIVERY", "received": "1h 42m ago", "received_title": "3/12/2026 4:59 PM"}, {"customer": "Promac Plumbing (Murray Macdougall) PO 1719", "order": "4 flashings (Shale Grey?) - add to Colac delivery", "priority": "ADD TO COLAC DELIVERY", "received": "1h 12m ago", "received_title": "3/12/2026 5:29 PM"}, {"customer": "MVCC Depot (Mick, mst5@bigpond) - 188 Holmes Rd Aberfeldie", "order": "Ocean Blue Corri 6x4270 + 4x1500; Opaque White fibreglass 2x4270 + 2x1500 if available", "priority": "NO DATE GIVEN", "received": "46m ago", "received_title": "3/12/2026 5:55 PM"}, {"customer": "TPM (Dave) - add to Monday job (via B S)", "order": "Brackets 45x5, 270 wide Spandek x6", "priority": "NO DATE GIVEN (add to Monday job)", "received": "1h 41m ago", "received_title": "3/12/2026 5:00 PM"}, {"customer": "Lysaght Geelong (Josh Sardi)", "order": "Quote: 1mm flashing / 4500 trough in colour", "priority": "QUOTE", "received": "6h 43m ago", "received_title": "3/12/2026 11:58 AM"}], "sent": [], "confirm": [{"order": "SO037405", "customer": "Specialised Plumbing (SPDR) - 13 Trookfield St", "note": "in Reply to Comment results and left Unassigned; send/PDF not confirmed yet"}], "mistakes": [], "front_unassigned": 6}, "MELTON": {"pending": [{"customer": "HJS (Paul Serong) - 40 Katia Greenvale", "order": "F1 Dover White flashing 1 @ 1.2m (P-SO007910)", "priority": "04/12 OR MON AM DELIVERY", "received": "29m ago", "received_title": "3/12/2026 6:12 PM"}, {"customer": "All About Metal Roofing (Kane) - batten order 31 Conductor Seymour", "order": "Battens 6m + batten zips, 4 drops", "priority": "09/12 DELIVERY", "received": "1h 16m ago", "received_title": "3/12/2026 5:25 PM"}], "sent": [], "confirm": [], "mistakes": [], "front_unassigned": 2}, "PAKENHAM": {"pending": [{"customer": "LST Roofing (Luke Tuddenham) - 13 Spearwood Rd Cardigan Ballarat", "order": "Surfmist flashings/cappings + interlocking panels", "priority": "11/12 7:30AM DELIVERY", "received": "1d 7h ago", "received_title": "2/12/2026 11:23 AM"}, {"customer": "Amir Osmani (EKOPOD)", "order": "Quote: Nailstrip 25mm seam 265 cover, Matt Nightsky/Monument, wall+roof sheets, cappings & flashings", "priority": "QUOTE", "received": "3d ago", "received_title": "30/11/2026 5:48 PM"}], "sent": [], "confirm": [], "mistakes": [], "front_unassigned": 2}};
+    const AS_OF = "4 Dec 2026 6:10 AM Melbourne";
+    const DATA = {"SUNBURY": {"pending": [{"customer": "SPDR Group (RT-Niharika) PO 130005 Job 24482 - 19 Ardrossan Cct Truganina", "order": "Monument, 14 dps and clip", "priority": "04/12 PICK UP (TODAY)", "received": "5m ago", "received_title": "4/12/2026 6:05 AM"}, {"customer": "Promac Plumbing (Murray Macdougall) PO 1719", "order": "4 flashings (Shale Grey?) - add to Colac delivery", "priority": "ADD TO COLAC DELIVERY", "received": "12h 41m ago", "received_title": "3/12/2026 5:29 PM"}, {"customer": "MVCC Depot (Mick, mst5@bigpond) - 188 Holmes Rd Aberfeldie", "order": "Ocean Blue Corri 6x4270 + 4x1500; Opaque White fibreglass 2x4270 + 2x1500 if available", "priority": "NO DATE GIVEN", "received": "12h 15m ago", "received_title": "3/12/2026 5:55 PM"}, {"customer": "TPM (Dave) - add to Monday job (via B S)", "order": "Brackets 45x5, 270 wide Spandek x6", "priority": "NO DATE GIVEN (add to Monday job)", "received": "13h 10m ago", "received_title": "3/12/2026 5:00 PM"}, {"customer": "SEEK (job ad expiring notice)", "order": "Not an order", "priority": "NOT AN ORDER", "received": "5m ago", "received_title": "4/12/2026 6:05 AM"}, {"customer": "Lysaght Geelong (Josh Sardi)", "order": "Quote: 1mm flashing / 4500 trough in colour", "priority": "QUOTE", "received": "18h 12m ago", "received_title": "3/12/2026 11:58 AM"}], "sent": [], "confirm": [{"order": "SO037405", "customer": "Specialised Plumbing (SPDR) - 13 Trookfield St", "note": "in Reply to Comment results and left Unassigned; send/PDF not confirmed yet"}], "mistakes": [], "front_unassigned": 6}, "MELTON": {"pending": [], "sent": [], "confirm": [], "mistakes": [], "front_unassigned": 0}, "PAKENHAM": {"pending": [{"customer": "LST Roofing (Luke Tuddenham) - 13 Spearwood Rd Cardigan Ballarat", "order": "Surfmist flashings/cappings + interlocking panels", "priority": "11/12 7:30AM DELIVERY", "received": "1d 18h ago", "received_title": "2/12/2026 11:23 AM"}, {"customer": "SPDR Group (RT-Niharika) PO 130004", "order": "Not yet read", "priority": "NOT YET READ", "received": "28m ago", "received_title": "4/12/2026 5:42 AM"}, {"customer": "Amir Osmani (EKOPOD)", "order": "Quote: Nailstrip 25mm seam 265 cover, Matt Nightsky/Monument, wall+roof sheets, cappings & flashings", "priority": "QUOTE", "received": "3d 12h ago", "received_title": "30/11/2026 5:48 PM"}], "sent": [], "confirm": [], "mistakes": [], "front_unassigned": 3}};
 
 (function () {
   var tabs = document.querySelectorAll(".tab");
